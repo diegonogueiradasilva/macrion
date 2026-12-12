@@ -29,4 +29,5 @@
 
 
     <!-- Current feature translations -->
+    <string name="notification_service_channel_name" translatable="false">Macrion</string>
 </resources>
