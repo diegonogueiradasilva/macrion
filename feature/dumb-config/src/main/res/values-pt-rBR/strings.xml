@@ -137,4 +137,5 @@
     <string name="split_discard_confirm">Descartar</string>
     <string name="split_keep_editing">Continuar editando</string>
     <string name="content_desc_toggle_overlay_preview">Mostrar ou ocultar a pré-visualização da ação</string>
+    <string name="title_action_count" translatable="false">%1$d/%2$d</string>
 </resources>
