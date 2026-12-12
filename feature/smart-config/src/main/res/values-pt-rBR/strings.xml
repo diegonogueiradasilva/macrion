@@ -654,4 +654,46 @@
     <string name="toast_capture_requires_entire_screen">A captura foi interrompida porque a área compartilhada mudou. Permita capturar a tela inteira para continuar.</string>
     <string name="toast_condition_image_save_failed">Não foi possível salvar a condição de imagem. Tente novamente.</string>
     <string name="message_copy_image_unavailable">Uma das imagens selecionadas não está mais disponível. Atualize a seleção ou capture a imagem novamente.</string>
+    <string name="generic_area_desc" translatable="false">[%1$d - %2$d; %3$d - %4$d]</string>
+    <string name="field_scenario_fps_limit_disable_rate" translatable="false">∞</string>
+    <string name="field_scenario_quality_resolution" translatable="false">%1$d x %2$d</string>
+    <string name="item_alphabet_name_arabic_desc" translatable="false">أبج</string>
+    <string name="item_alphabet_name_chinese_simplified_desc" translatable="false">汉字</string>
+    <string name="item_alphabet_name_chinese_traditional_desc" translatable="false">漢字</string>
+    <string name="item_alphabet_name_cyrillic_desc" translatable="false">АБВ</string>
+    <string name="item_alphabet_name_devanagari_desc" translatable="false">अआइ</string>
+    <string name="item_alphabet_name_japanese_desc" translatable="false">あア日</string>
+    <string name="item_alphabet_name_kannada_desc" translatable="false">ಅಆಇ</string>
+    <string name="item_alphabet_name_korean_desc" translatable="false">가나다</string>
+    <string name="item_alphabet_name_latin_desc" translatable="false">ABC</string>
+    <string name="item_alphabet_name_tamil_desc" translatable="false">அஆஇ</string>
+    <string name="item_alphabet_name_telugu_desc" translatable="false">అఆఇ</string>
+    <string name="field_click_offset_desc" translatable="false">X=%1$d Y=%2$d</string>
+    <string name="field_click_offset_x" translatable="false">X</string>
+    <string name="field_click_offset_y" translatable="false">Y</string>
+    <string name="dialog_title_intent" translatable="false">Intent</string>
+    <string name="dialog_title_intent_flags" translatable="false">Flags</string>
+    <string name="dialog_title_intent_actions" translatable="false">Ações de Intent</string>
+    <string name="dialog_title_intent_component_name" translatable="false">Nome do componente</string>
+    <string name="dropdown_intent_sending_type_item_activity" translatable="false">Iniciar atividade</string>
+    <string name="dropdown_intent_sending_type_item_broadcast" translatable="false">Enviar broadcast</string>
+    <string name="field_intent_action_label" translatable="false">Ação</string>
+    <string name="field_intent_broadcast_action_label" translatable="false">Ação de broadcast</string>
+    <string name="field_intent_flags_label" translatable="false">Flags</string>
+    <string name="field_intent_component_name_label" translatable="false">Nome do componente</string>
+    <string name="field_intent_extra_title" translatable="false">Extras</string>
+    <string name="dialog_intent_extra_title" translatable="false">Extra</string>
+    <string name="dropdown_intent_extra_type_item_boolean" translatable="false">Booleano</string>
+    <string name="dropdown_intent_extra_type_item_byte" translatable="false">Byte</string>
+    <string name="dropdown_intent_extra_type_item_char" translatable="false">Char</string>
+    <string name="dropdown_intent_extra_type_item_double" translatable="false">Double</string>
+    <string name="dropdown_intent_extra_type_item_int" translatable="false">Inteiro</string>
+    <string name="dropdown_intent_extra_type_item_float" translatable="false">Float</string>
+    <string name="dropdown_intent_extra_type_item_short" translatable="false">Short</string>
+    <string name="dropdown_intent_extra_type_item_string" translatable="false">String</string>
+    <string name="dropdown_extra_boolean_item_true" translatable="false">Verdadeiro</string>
+    <string name="dropdown_extra_boolean_item_false" translatable="false">Falso</string>
+    <string name="dropdown_counter_operation_item_add" translatable="false">+</string>
+    <string name="dropdown_counter_operation_item_set" translatable="false">=</string>
+    <string name="dropdown_counter_operation_item_minus" translatable="false">-</string>
 </resources>
