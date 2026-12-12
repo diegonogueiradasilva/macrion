@@ -24,4 +24,5 @@
 
 
     <!-- Current feature translations -->
+    <string name="button_open_dont_kill_my_app" translatable="false">Don\'t kill my app</string>
 </resources>
