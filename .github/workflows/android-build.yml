@@ -1,0 +1,38 @@
+name: Build APK
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: zulu
+          java-version: '25'
+          cache: gradle
+
+      - name: Build debug APK
+        run: ./gradlew --no-daemon :smartautoclicker:assembleFDroidDebug --stacktrace
+        env:
+          JAVA_TOOL_OPTIONS: -Djava.net.preferIPv4Stack=true
+
+      - name: Publish release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v0.7.7-pt-BR
+          name: Macrion 0.7.7 em português (fork)
+          body: |
+            Macrion 0.7.7 com tradução completa para português brasileiro.
+
+            Fork de vibhor1102/macrion. APK compilado no GitHub Actions (variante fDroid debug).
+          files: smartautoclicker/build/outputs/apk/fDroid/debug/*.apk
